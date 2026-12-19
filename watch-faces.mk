@@ -64,4 +64,5 @@ SRCS += \
   ./watch-faces/complication/wumpus_face.c \
   ./watch-faces/complication/sun_moon_compass_face.c \
   ./watch-faces/sensor/temperature_estimation_face.c \
+  ./watch-faces/complication/zazen_face.c \
 # New watch faces go above this line.
